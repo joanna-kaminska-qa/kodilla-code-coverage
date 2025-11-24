@@ -1,0 +1,1 @@
+C:\Users\Joanna\Desktop\Testowanie\Kurs\Projekty\kodilla-code-coverage\build\classes\java\test\com\kodilla\jacoco\YearTestSuite.class

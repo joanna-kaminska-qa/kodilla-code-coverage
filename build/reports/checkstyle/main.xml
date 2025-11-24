@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="8.30">
+<file name="C:\Users\Joanna\Desktop\Testowanie\Kurs\Projekty\kodilla-code-coverage\src\main\java\com\kodilla\jacoco\Year.java">
+</file>
+<file name="C:\Users\Joanna\Desktop\Testowanie\Kurs\Projekty\kodilla-code-coverage\src\main\java\com\kodilla\Main.java">
+<error line="7" severity="warning" message="Line is longer than 100 characters (found 103)." source="com.puppycrawl.tools.checkstyle.checks.sizes.LineLengthCheck"/>
+<error line="12" severity="warning" message="Line is longer than 100 characters (found 159)." source="com.puppycrawl.tools.checkstyle.checks.sizes.LineLengthCheck"/>
+<error line="13" severity="warning" message="Line is longer than 100 characters (found 108)." source="com.puppycrawl.tools.checkstyle.checks.sizes.LineLengthCheck"/>
+</file>
+<file name="C:\Users\Joanna\Desktop\Testowanie\Kurs\Projekty\kodilla-code-coverage\src\main\java\com\kodilla\spotbugs\BadCodeExample.java">
+<error line="11" severity="warning" message="&apos;METHOD_DEF&apos; should be separated from previous statement." source="com.puppycrawl.tools.checkstyle.checks.whitespace.EmptyLineSeparatorCheck"/>
+<error line="18" severity="warning" message="&apos;METHOD_DEF&apos; should be separated from previous statement." source="com.puppycrawl.tools.checkstyle.checks.whitespace.EmptyLineSeparatorCheck"/>
+</file>
+</checkstyle>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.kodilla.jacoco.YearTestSuite" tests="4" skipped="0" failures="0" errors="0" timestamp="2025-11-24T16:52:36.367Z" hostname="DESKTOP-CMK6P3P" time="0.052">
+  <properties/>
+  <testcase name="shouldBeLeapYearIfDivisibleBy400()" classname="com.kodilla.jacoco.YearTestSuite" time="0.041"/>
+  <testcase name="shouldNotBeLeapYearIfNotDivisibleBy4()" classname="com.kodilla.jacoco.YearTestSuite" time="0.003"/>
+  <testcase name="shouldBeLeapYearIfDivisibleBy4ButNotBy100()" classname="com.kodilla.jacoco.YearTestSuite" time="0.002"/>
+  <testcase name="shouldNotBeLeapYearIfDivisibleBy100ButNotBy400()" classname="com.kodilla.jacoco.YearTestSuite" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
