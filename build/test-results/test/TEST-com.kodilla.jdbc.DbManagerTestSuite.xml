@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.kodilla.jdbc.DbManagerTestSuite" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-11-25T18:37:16.280Z" hostname="DESKTOP-CMK6P3P" time="0.111">
+  <properties/>
+  <testcase name="testSelectUsers()" classname="com.kodilla.jdbc.DbManagerTestSuite" time="0.087"/>
+  <testcase name="testConnect()" classname="com.kodilla.jdbc.DbManagerTestSuite" time="0.002"/>
+  <testcase name="testSelectUsersAndPosts()" classname="com.kodilla.jdbc.DbManagerTestSuite" time="0.016"/>
+  <system-out><![CDATA[JOHN, SMITH
+Zachary, Lee
+Stephanie, Kovalsky
+Thomas, Landgren
+John, Thomson
+Zara, Ali
+Otman, Use
+Mark, Boq
+Uli, Wimer
+Oli, Kosiw
+Zara, Ali
+Otman, Use
+Mark, Boq
+Uli, Wimer
+Oli, Kosiw
+Zara, Ali
+Otman, Use
+Mark, Boq
+Uli, Wimer
+Oli, Kosiw
+Zara, Ali
+Otman, Use
+Mark, Boq
+Uli, Wimer
+Oli, Kosiw
+JOHN, SMITH
+Zachary, Lee
+Stephanie, Kovalsky
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
