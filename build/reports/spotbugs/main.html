@@ -75,6 +75,7 @@
       <p>Code analyzed:</p>
       <ul>
          <li>C:\Users\Joanna\Desktop\Testowanie\Kurs\Projekty\kodilla-code-coverage\build\classes\java\main\com\kodilla\jacoco\Year.class</li>
+         <li>C:\Users\Joanna\Desktop\Testowanie\Kurs\Projekty\kodilla-code-coverage\build\classes\java\main\com\kodilla\jdbc\DbManager.class</li>
          <li>C:\Users\Joanna\Desktop\Testowanie\Kurs\Projekty\kodilla-code-coverage\build\classes\java\main\com\kodilla\Main.class</li>
          <li>C:\Users\Joanna\Desktop\Testowanie\Kurs\Projekty\kodilla-code-coverage\build\classes\java\main\com\kodilla\spotbugs\BadCodeExample.class</li>
       </ul>
@@ -83,9 +84,9 @@
          <br/>
       </p>
       <h2>Metrics</h2>
-      <p>42 lines of code analyzed,
-	in 3 classes, 
-	in 3 packages.</p>
+      <p>58 lines of code analyzed,
+	in 4 classes, 
+	in 4 packages.</p>
       <table width="500" cellpadding="5" cellspacing="2">
          <tr class="tableheader">
             <th align="left">Metric</th>
@@ -99,18 +100,18 @@
          </tr>
          <tr class="tablerow1">
             <td>Medium Priority Warnings</td>
-            <td align="right"/>
-            <td align="right">0.00</td>
+            <td align="right">3</td>
+            <td align="right">51.72</td>
          </tr>
          <tr class="$totalClass">
             <td>
                <b>Total Warnings</b>
             </td>
             <td align="right">
-               <b>0</b>
+               <b>3</b>
             </td>
             <td align="right">
-               <b>0.00</b>
+               <b>51.72</b>
             </td>
          </tr>
       </table>
@@ -124,6 +125,15 @@
       <h2>Contents</h2>
       <ul>
          <li>
+            <a href="#Warnings_BAD_PRACTICE">Bad practice Warnings</a>
+         </li>
+         <li>
+            <a href="#Warnings_CORRECTNESS">Correctness Warnings</a>
+         </li>
+         <li>
+            <a href="#Warnings_MALICIOUS_CODE">Malicious code vulnerability Warnings</a>
+         </li>
+         <li>
             <a href="#Details">Details</a>
          </li>
       </ul>
@@ -135,17 +145,138 @@
          </tr>
          <tr class="tablerow0">
             <td>
+               <a href="#Warnings_BAD_PRACTICE">Bad practice Warnings</a>
+            </td>
+            <td align="right">1</td>
+         </tr>
+         <tr class="tablerow1">
+            <td>
+               <a href="#Warnings_CORRECTNESS">Correctness Warnings</a>
+            </td>
+            <td align="right">1</td>
+         </tr>
+         <tr class="tablerow0">
+            <td>
+               <a href="#Warnings_MALICIOUS_CODE">Malicious code vulnerability Warnings</a>
+            </td>
+            <td align="right">1</td>
+         </tr>
+         <tr class="tablerow1">
+            <td>
                <b>Total</b>
             </td>
             <td align="right">
-               <b>0</b>
+               <b>3</b>
             </td>
          </tr>
       </table>
       <h1>Warnings</h1>
       <p>Click on a warning row to see full context information.</p>
+      <h2>
+         <a name="Warnings_BAD_PRACTICE">Bad practice Warnings</a>
+      </h2>
+      <table class="warningtable" width="100%" cellspacing="0">
+         <tr class="tableheader">
+            <th align="left">Code</th>
+            <th align="left">Warning</th>
+         </tr>
+         <tr class="tablerow1" onclick="toggleRow('d1e54');">
+            <td>
+               <span class="priority-2">CT</span>
+            </td>
+            <td>Exception thrown in class com.kodilla.jdbc.DbManager at new com.kodilla.jdbc.DbManager() will leave the constructor. The object under construction remains partially initialized and may be vulnerable to Finalizer attacks.</td>
+         </tr>
+         <tr class="detailrow1">
+            <td/>
+            <td>
+               <p id="d1e54" style="display: none;">
+                  <a href="#CT_CONSTRUCTOR_THROW">Bug type CT_CONSTRUCTOR_THROW (click for details)</a>
+                  <br/>In class com.kodilla.jdbc.DbManager<br/>In method new com.kodilla.jdbc.DbManager()<br/>At DbManager.java:[line 16]<br/>At DbManager.java:[line 16]</p>
+            </td>
+         </tr>
+      </table>
+      <h2>
+         <a name="Warnings_CORRECTNESS">Correctness Warnings</a>
+      </h2>
+      <table class="warningtable" width="100%" cellspacing="0">
+         <tr class="tableheader">
+            <th align="left">Code</th>
+            <th align="left">Warning</th>
+         </tr>
+         <tr class="tablerow1" onclick="toggleRow('d1e84');">
+            <td>
+               <span class="priority-2">SING</span>
+            </td>
+            <td>Instance-getter method of class using singleton design pattern (com.kodilla.jdbc.DbManager) is not synchronized.</td>
+         </tr>
+         <tr class="detailrow1">
+            <td/>
+            <td>
+               <p id="d1e84" style="display: none;">
+                  <a href="#SING_SINGLETON_GETTER_NOT_SYNCHRONIZED">Bug type SING_SINGLETON_GETTER_NOT_SYNCHRONIZED (click for details)</a>
+                  <br/>In class com.kodilla.jdbc.DbManager<br/>In method com.kodilla.jdbc.DbManager.getInstance()<br/>At DbManager.java:[lines 23-26]</p>
+            </td>
+         </tr>
+      </table>
+      <h2>
+         <a name="Warnings_MALICIOUS_CODE">Malicious code vulnerability Warnings</a>
+      </h2>
+      <table class="warningtable" width="100%" cellspacing="0">
+         <tr class="tableheader">
+            <th align="left">Code</th>
+            <th align="left">Warning</th>
+         </tr>
+         <tr class="tablerow1" onclick="toggleRow('d1e68');">
+            <td>
+               <span class="priority-2">EI</span>
+            </td>
+            <td>com.kodilla.jdbc.DbManager.getConnection() may expose internal representation by returning DbManager.conn</td>
+         </tr>
+         <tr class="detailrow1">
+            <td/>
+            <td>
+               <p id="d1e68" style="display: none;">
+                  <a href="#EI_EXPOSE_REP">Bug type EI_EXPOSE_REP (click for details)</a>
+                  <br/>In class com.kodilla.jdbc.DbManager<br/>In method com.kodilla.jdbc.DbManager.getConnection()<br/>Field com.kodilla.jdbc.DbManager.conn<br/>At DbManager.java:[line 30]</p>
+            </td>
+         </tr>
+      </table>
       <h1>
          <a name="Details">Details</a>
       </h1>
-   </body>
+      <h2>
+         <a name="CT_CONSTRUCTOR_THROW">CT_CONSTRUCTOR_THROW: Be wary of letting constructors throw exceptions.</a>
+      </h2>
+      
+            <p>Classes that throw exceptions in their constructors are vulnerable to Finalizer attacks</p>
+
+            <p>A finalizer attack can be prevented, by declaring the class final, using an empty finalizer declared as final, or by a clever use of a private constructor.</p>
+
+            <p>See <a href="https://wiki.sei.cmu.edu/confluence/display/java/OBJ11-J.+Be+wary+of+letting+constructors+throw+exceptions"><code>SEI CERT Rule OBJ-11</code></a>
+            for more information.
+            </p>
+            
+    <h2>
+         <a name="EI_EXPOSE_REP">EI_EXPOSE_REP: May expose internal representation by returning reference to mutable object</a>
+      </h2>
+
+  <p> Returning a reference to a mutable object value stored in one of the object's fields
+  exposes the internal representation of the object.&nbsp;
+   If instances
+   are accessed by untrusted code, and unchecked changes to
+   the mutable object would compromise security or other
+   important properties, you will need to do something different.
+  Returning a new copy of the object is better approach in many situations.</p>
+
+    <h2>
+         <a name="SING_SINGLETON_GETTER_NOT_SYNCHRONIZED">SING_SINGLETON_GETTER_NOT_SYNCHRONIZED: Instance-getter method of class using singleton design pattern is not synchronized.</a>
+      </h2>
+      
+        <p>
+        Instance-getter method of class using singleton design pattern is not synchronized. When this method is invoked by two or more threads simultaneously, 
+        multiple instantiation of a singleton class becomes possible.<br><br>
+        
+        <a href="https://wiki.sei.cmu.edu/confluence/display/java/MSC07-J.+Prevent+multiple+instantiations+of+singleton+objects">SEI CERT MSC07-J</a> rule
+        </p>
+    </body>
 </html>

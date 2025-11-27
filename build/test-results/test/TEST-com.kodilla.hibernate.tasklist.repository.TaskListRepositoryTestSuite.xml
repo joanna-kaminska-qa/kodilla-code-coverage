@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.kodilla.hibernate.tasklist.repository.TaskListRepositoryTestSuite" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-11-27T16:03:24.119Z" hostname="DESKTOP-CMK6P3P" time="0.843">
+  <properties/>
+  <testcase name="testFindByListName()" classname="com.kodilla.hibernate.tasklist.repository.TaskListRepositoryTestSuite" time="0.843"/>
+  <system-out><![CDATA[17:03:19.210 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.kodilla.hibernate.tasklist.repository.TaskListRepositoryTestSuite]: TaskListRepositoryTestSuite does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+17:03:19.431 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.kodilla.CodeCoverageApplication for test class com.kodilla.hibernate.tasklist.repository.TaskListRepositoryTestSuite
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2025-11-27T17:03:20.050+01:00  INFO 11860 --- [    Test worker] c.k.h.t.r.TaskListRepositoryTestSuite    : Starting TaskListRepositoryTestSuite using Java 21.0.8 with PID 11860 (started by Joanna in C:\Users\Joanna\Desktop\Testowanie\Kurs\Projekty\kodilla-code-coverage)
+2025-11-27T17:03:20.052+01:00  INFO 11860 --- [    Test worker] c.k.h.t.r.TaskListRepositoryTestSuite    : No active profile set, falling back to 1 default profile: "default"
+2025-11-27T17:03:20.630+01:00  INFO 11860 --- [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-27T17:03:20.707+01:00  INFO 11860 --- [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 68 ms. Found 2 JPA repository interfaces.
+2025-11-27T17:03:21.253+01:00  INFO 11860 --- [    Test worker] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-27T17:03:21.339+01:00  INFO 11860 --- [    Test worker] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2025-11-27T17:03:21.384+01:00  INFO 11860 --- [    Test worker] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-27T17:03:21.757+01:00  INFO 11860 --- [    Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-27T17:03:21.803+01:00  INFO 11860 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-27T17:03:22.073+01:00  INFO 11860 --- [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1c63d92e
+2025-11-27T17:03:22.076+01:00  INFO 11860 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-27T17:03:23.508+01:00  INFO 11860 --- [    Test worker] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-27T17:03:23.571+01:00  INFO 11860 --- [    Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-27T17:03:24.108+01:00  INFO 11860 --- [    Test worker] c.k.h.t.r.TaskListRepositoryTestSuite    : Started TaskListRepositoryTestSuite in 4.424 seconds (process running for 6.361)
+Hibernate: select next_val as id_val from tasklists_seq for update
+Hibernate: update tasklists_seq set next_val= ? where next_val=?
+Hibernate: insert into tasklists (description,listname,id) values (?,?,?)
+Hibernate: select tl1_0.id,tl1_0.description,tl1_0.listname from tasklists tl1_0 where tl1_0.listname=?
+Hibernate: select tl1_0.id,tl1_0.description,tl1_0.listname from tasklists tl1_0 where tl1_0.id=?
+Hibernate: delete from tasklists where id=?
+]]></system-out>
+  <system-err><![CDATA[WARNING: A Java agent has been loaded dynamically (C:\Users\Joanna\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy-agent\1.14.13\979ce25f7d3096a2e82214ba7dc972a05ce7a171\byte-buddy-agent-1.14.13.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>

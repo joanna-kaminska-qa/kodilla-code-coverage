@@ -1,3 +1,4 @@
 C:\Users\Joanna\Desktop\Testowanie\Kurs\Projekty\kodilla-code-coverage\build\classes\java\main\com\kodilla\jacoco\Year.class
+C:\Users\Joanna\Desktop\Testowanie\Kurs\Projekty\kodilla-code-coverage\build\classes\java\main\com\kodilla\jdbc\DbManager.class
 C:\Users\Joanna\Desktop\Testowanie\Kurs\Projekty\kodilla-code-coverage\build\classes\java\main\com\kodilla\Main.class
 C:\Users\Joanna\Desktop\Testowanie\Kurs\Projekty\kodilla-code-coverage\build\classes\java\main\com\kodilla\spotbugs\BadCodeExample.class

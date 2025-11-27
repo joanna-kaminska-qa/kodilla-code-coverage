@@ -2,4 +2,6 @@
 <checkstyle version="8.30">
 <file name="C:\Users\Joanna\Desktop\Testowanie\Kurs\Projekty\kodilla-code-coverage\src\test\java\com\kodilla\jacoco\YearTestSuite.java">
 </file>
+<file name="C:\Users\Joanna\Desktop\Testowanie\Kurs\Projekty\kodilla-code-coverage\src\test\java\com\kodilla\jdbc\DbManagerTestSuite.java">
+</file>
 </checkstyle>
