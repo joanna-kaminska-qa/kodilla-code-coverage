@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="pl"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>TaskFinancialDetails.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">kodilla-code-coverage</a> &gt; <a href="index.source.html" class="el_package">com.kodilla.hibernate.task</a> &gt; <span class="el_source">TaskFinancialDetails.java</span></div><h1>TaskFinancialDetails.java</h1><pre class="source lang-java linenums">package com.kodilla.hibernate.task;
+
+import jakarta.persistence.*;
+import jakarta.validation.constraints.NotNull;
+import java.math.BigDecimal;
+
+@Entity
+@Table(name = &quot;TASKS_FINANCIALS&quot;)
+public class TaskFinancialDetails {
+
+    private int id;
+    private BigDecimal price;
+    private boolean paid;
+    private Task task; // relacja do Task
+
+<span class="fc" id="L16">    public TaskFinancialDetails() {</span>
+<span class="fc" id="L17">    }</span>
+
+<span class="fc" id="L19">    public TaskFinancialDetails(BigDecimal price, boolean paid) {</span>
+<span class="fc" id="L20">        this.price = price;</span>
+<span class="fc" id="L21">        this.paid = paid;</span>
+<span class="fc" id="L22">    }</span>
+
+    @Id
+    @GeneratedValue
+    @NotNull
+    @Column(name = &quot;FINANCIAL_ID&quot;, unique = true)
+    public int getId() {
+        return id;
+    }
+
+    @NotNull
+    @Column(name = &quot;PRICE&quot;)
+    public BigDecimal getPrice() {
+<span class="fc" id="L35">        return price;</span>
+    }
+
+    @NotNull
+    @Column(name = &quot;PAID&quot;)
+    public boolean isPaid() {
+<span class="fc" id="L41">        return paid;</span>
+    }
+
+    // Właściciel relacji jest po stronie TaskFinancialDetails
+    @OneToOne(mappedBy = &quot;taskFinancialDetails&quot;, cascade = CascadeType.ALL)
+    public Task getTask() {
+<span class="fc" id="L47">        return task;</span>
+    }
+
+    public void setId(int id) {
+<span class="fc" id="L51">        this.id = id;</span>
+<span class="fc" id="L52">    }</span>
+
+    public void setPrice(BigDecimal price) {
+<span class="fc" id="L55">        this.price = price;</span>
+<span class="fc" id="L56">    }</span>
+
+    public void setPaid(boolean paid) {
+<span class="fc" id="L59">        this.paid = paid;</span>
+<span class="fc" id="L60">    }</span>
+
+    public void setTask(Task task) {
+<span class="fc" id="L63">        this.task = task;</span>
+<span class="fc" id="L64">    }</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.12.202403310830</span></div></body></html>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.kodilla.hibernate.task.repository.TaskRepositoryTestSuite" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-11-28T16:49:01.764Z" hostname="DESKTOP-CMK6P3P" time="0.568">
+  <properties/>
+  <testcase name="testTaskRepositoryFindByDuration()" classname="com.kodilla.hibernate.task.repository.TaskRepositoryTestSuite" time="0.568"/>
+  <system-out><![CDATA[2025-11-28T17:49:01.744+01:00  INFO 12276 --- [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.kodilla.hibernate.task.repository.TaskRepositoryTestSuite]: TaskRepositoryTestSuite does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-11-28T17:49:01.756+01:00  INFO 12276 --- [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.kodilla.CodeCoverageApplication for test class com.kodilla.hibernate.task.repository.TaskRepositoryTestSuite
+Hibernate: select next_val as id_val from tasks_seq for update
+Hibernate: update tasks_seq set next_val= ? where next_val=?
+Hibernate: select next_val as id_val from tasks_financials_seq for update
+Hibernate: update tasks_financials_seq set next_val= ? where next_val=?
+Hibernate: insert into tasks_financials (paid,price,financial_id) values (?,?,?)
+Hibernate: insert into tasks (created,description,duration,tasks_financials_id,tasklist_id,id) values (?,?,?,?,?,?)
+Hibernate: select t1_0.id,t1_0.created,t1_0.description,t1_0.duration,t1_0.tasks_financials_id,t1_0.tasklist_id from tasks t1_0 where t1_0.duration=?
+Hibernate: select tfd1_0.financial_id,tfd1_0.paid,tfd1_0.price,t1_0.id,t1_0.created,t1_0.description,t1_0.duration,tl1_0.id,tl1_0.description,tl1_0.listname from tasks_financials tfd1_0 left join tasks t1_0 on tfd1_0.financial_id=t1_0.tasks_financials_id left join tasklists tl1_0 on tl1_0.id=t1_0.tasklist_id where tfd1_0.financial_id=?
+Hibernate: select t1_0.id,t1_0.created,t1_0.description,t1_0.duration,tfd1_0.financial_id,tfd1_0.paid,tfd1_0.price,tl1_0.id,tl1_0.description,tl1_0.listname from tasks t1_0 left join tasks_financials tfd1_0 on tfd1_0.financial_id=t1_0.tasks_financials_id left join tasklists tl1_0 on tl1_0.id=t1_0.tasklist_id where t1_0.id=?
+Hibernate: delete from tasks where id=?
+Hibernate: delete from tasks_financials where financial_id=?
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

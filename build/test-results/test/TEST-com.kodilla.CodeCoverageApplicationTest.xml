@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.kodilla.CodeCoverageApplicationTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-11-28T16:49:01.036Z" hostname="DESKTOP-CMK6P3P" time="0.7">
+  <properties/>
+  <testcase name="contextLoads()" classname="com.kodilla.CodeCoverageApplicationTest" time="0.7"/>
+  <system-out><![CDATA[17:48:52.195 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.kodilla.CodeCoverageApplicationTest]: CodeCoverageApplicationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+17:48:52.559 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.kodilla.CodeCoverageApplication for test class com.kodilla.CodeCoverageApplicationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2025-11-28T17:48:53.800+01:00  INFO 12276 --- [    Test worker] c.kodilla.CodeCoverageApplicationTest    : Starting CodeCoverageApplicationTest using Java 21.0.8 with PID 12276 (started by Joanna in C:\Users\Joanna\Desktop\Testowanie\Kurs\Projekty\kodilla-code-coverage)
+2025-11-28T17:48:53.803+01:00  INFO 12276 --- [    Test worker] c.kodilla.CodeCoverageApplicationTest    : No active profile set, falling back to 1 default profile: "default"
+2025-11-28T17:48:54.852+01:00  INFO 12276 --- [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-28T17:48:54.980+01:00  INFO 12276 --- [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 111 ms. Found 5 JPA repository interfaces.
+2025-11-28T17:48:55.875+01:00  INFO 12276 --- [    Test worker] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-28T17:48:56.027+01:00  INFO 12276 --- [    Test worker] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2025-11-28T17:48:56.128+01:00  INFO 12276 --- [    Test worker] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-28T17:48:56.759+01:00  INFO 12276 --- [    Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-28T17:48:56.849+01:00  INFO 12276 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-28T17:48:57.357+01:00  INFO 12276 --- [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@51f74187
+2025-11-28T17:48:57.363+01:00  INFO 12276 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-28T17:49:00.098+01:00  INFO 12276 --- [    Test worker] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-28T17:49:00.236+01:00  INFO 12276 --- [    Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-28T17:49:01.029+01:00  INFO 12276 --- [    Test worker] c.kodilla.CodeCoverageApplicationTest    : Started CodeCoverageApplicationTest in 7.932 seconds (process running for 11.235)
+]]></system-out>
+  <system-err><![CDATA[WARNING: A Java agent has been loaded dynamically (C:\Users\Joanna\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy-agent\1.14.13\979ce25f7d3096a2e82214ba7dc972a05ce7a171\byte-buddy-agent-1.14.13.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>
