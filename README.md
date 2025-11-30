@@ -1,4 +1,4 @@
-# kodilla-code-coverage
+# code-coverage-quality
 
 ![Java 21](https://img.shields.io/badge/Java-21-blue)
 ![Gradle](https://img.shields.io/badge/Gradle-8-green)
